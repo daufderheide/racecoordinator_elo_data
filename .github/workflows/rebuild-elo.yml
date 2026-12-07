@@ -4,12 +4,14 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/workflows/rebuild-elo.yml"
       - "clubs/**/races/*.json"
       - "clubs/**/drivers.json"
       - "clubs/**/config.json"
       - "clubs/**/ratings.json"
       - "clubs/**/club.json"
       - "docs/index.html"
+      - "docs/relay.html"
       - "docs/assets/**"
   workflow_dispatch:
 
@@ -24,12 +26,10 @@ permissions:
   id-token: write
 
 jobs:
-  rebuild-and-publish:
+  build:
     runs-on: ubuntu-latest
-    # The environment GitHub Pages deploys to (actions/deploy-pages asks for it).
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      pages_enabled: ${{ steps.pages_check.outcome == 'success' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,24 +50,38 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add clubs/ docs/data/ || true
+          for dir in clubs docs/data; do
+            if [ -e "$dir" ]; then
+              git add "$dir"
+            fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "chore(elo): rebuild club rankings and snapshots"
             git push
           fi
 
       # Publishes docs/ when GitHub Pages is on (Settings -> Pages -> Source: GitHub Actions).
-      # While Pages is off, this step fails quietly and the two after it are skipped.
+      # While Pages is off, this step fails quietly and upload/deploy are skipped.
       - name: Check GitHub Pages
         id: pages_check
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
         continue-on-error: true
+
       - name: Upload the Website
         if: steps.pages_check.outcome == 'success'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "docs"
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.pages_enabled == 'true'
+    runs-on: ubuntu-latest
+    # The environment GitHub Pages deploys to (actions/deploy-pages asks for it).
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy GitHub Pages
         id: deployment
-        if: steps.pages_check.outcome == 'success'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
