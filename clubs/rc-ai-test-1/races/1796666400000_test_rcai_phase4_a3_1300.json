@@ -1,0 +1,39 @@
+{
+  "fingerprint": "test_rcai_phase4_a3_1300",
+  "club_id": "rc-ai-test-1",
+  "source_track_id": "trk-pca-heights",
+  "source_track_name": "The Heights",
+  "timestamp": 1796666400000,
+  "race_id": "race-test-a3",
+  "race_name": "Phase 4 Baseline A3 (13:00)",
+  "season_id": null,
+  "event_id": null,
+  "event_name": null,
+  "excluded": false,
+  "entries": [
+    {
+      "rank": 1,
+      "group": 0,
+      "kind": "driver",
+      "name": "Driver 1A",
+      "nickname": "D1",
+      "team_members": []
+    },
+    {
+      "rank": 2,
+      "group": 0,
+      "kind": "driver",
+      "name": "Driver 3",
+      "nickname": "D3",
+      "team_members": []
+    },
+    {
+      "rank": 3,
+      "group": 0,
+      "kind": "driver",
+      "name": "Driver 2",
+      "nickname": "D2",
+      "team_members": []
+    }
+  ]
+}
