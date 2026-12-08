@@ -1,6 +1,6 @@
 {
   "club_id": "rc-ai-test-1",
-  "updated_at": 1796698128461,
+  "updated_at": 1796698230110,
   "settings": {
     "k_factor": 32,
     "start_rating": 1500,
@@ -8,7 +8,7 @@
     "provisional_multiplier": 2,
     "reset_at": 0
   },
-  "race_count": 1,
+  "race_count": 2,
   "rankings": [
     {
       "position": 1,
@@ -23,25 +23,36 @@
     },
     {
       "position": 2,
-      "key": "driver:driver 4|d4",
-      "name": "Driver 4",
-      "nickname": "D4",
-      "rating": 1500,
-      "races": 1,
-      "wins": 0,
-      "last_change": 0,
-      "last_raced": 1796655600000
-    },
-    {
-      "position": 3,
       "key": "driver:driver 5|d5",
       "name": "Driver 5",
       "nickname": "D5",
-      "rating": 1468,
+      "rating": 1502.9,
+      "races": 2,
+      "wins": 1,
+      "last_change": 34.9,
+      "last_raced": 1796659200000
+    },
+    {
+      "position": 3,
+      "key": "driver:driver 6|d6",
+      "name": "Driver 6",
+      "nickname": "D6",
+      "rating": 1498.5,
       "races": 1,
       "wins": 0,
-      "last_change": -32,
-      "last_raced": 1796655600000
+      "last_change": -1.5,
+      "last_raced": 1796659200000
+    },
+    {
+      "position": 4,
+      "key": "driver:driver 4|d4",
+      "name": "Driver 4",
+      "nickname": "D4",
+      "rating": 1466.5,
+      "races": 2,
+      "wins": 0,
+      "last_change": -33.5,
+      "last_raced": 1796659200000
     }
   ]
 }
