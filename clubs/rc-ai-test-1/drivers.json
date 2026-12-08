@@ -13,5 +13,10 @@
     "name": "Driver 5",
     "nickname": "D5",
     "home_track": "The Heights"
+  },
+  "driver 6|d6": {
+    "name": "Driver 6",
+    "nickname": "D6",
+    "home_track": "Basement Oval"
   }
 }
