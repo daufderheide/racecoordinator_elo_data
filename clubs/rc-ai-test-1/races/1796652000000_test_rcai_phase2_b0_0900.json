@@ -1,0 +1,39 @@
+{
+  "fingerprint": "test_rcai_phase2_b0_0900",
+  "club_id": "rc-ai-test-1",
+  "source_track_id": "trk-pcb-basement",
+  "source_track_name": "Basement Oval",
+  "timestamp": 1796652000000,
+  "race_id": "race-test-b0",
+  "race_name": "Phase 2 Delayed Heat B0 (09:00)",
+  "season_id": null,
+  "event_id": null,
+  "event_name": null,
+  "excluded": false,
+  "entries": [
+    {
+      "rank": 1,
+      "group": 0,
+      "kind": "driver",
+      "name": "driver 4",
+      "nickname": "d4",
+      "team_members": []
+    },
+    {
+      "rank": 2,
+      "group": 0,
+      "kind": "driver",
+      "name": "Driver 2",
+      "nickname": "D2",
+      "team_members": []
+    },
+    {
+      "rank": 3,
+      "group": 0,
+      "kind": "driver",
+      "name": "Driver 5",
+      "nickname": "D5",
+      "team_members": []
+    }
+  ]
+}
