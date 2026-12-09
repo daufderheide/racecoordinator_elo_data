@@ -1,0 +1,808 @@
+{
+  "fingerprint": "a72c439e212b885df1ee98d0",
+  "club_id": "james-slotshed-b953",
+  "source_track_id": "slotforge-gp",
+  "source_track_name": "SlotForge GP",
+  "timestamp": 1790967600000,
+  "race_id": "demo-race-1",
+  "race_name": "Friday Night Sprint",
+  "season_id": null,
+  "event_id": null,
+  "event_name": null,
+  "excluded": false,
+  "entries": [
+    {
+      "rank": 1,
+      "group": 1,
+      "kind": "driver",
+      "name": "James",
+      "nickname": "James",
+      "team_members": [],
+      "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b",
+      "stats": {
+        "laps": 69,
+        "time_ms": 458599,
+        "best_ms": 6432,
+        "avg_ms": 6646,
+        "median_ms": 6639,
+        "consistency": 99.7,
+        "best5_ms": 6436,
+        "best3_in_row_ms": 6443,
+        "gap_leader": 0,
+        "laps_down": 0,
+        "laps_led": 40,
+        "lane_laps": [
+          35,
+          34
+        ],
+        "lane_best_ms": [
+          6432,
+          6636
+        ],
+        "points": 69,
+        "false_starts": 0,
+        "reaction_ms": 210
+      },
+      "car": {
+        "uid": "b3390036-18e3-4ee0-b851-388f7b7a509e",
+        "name": "Mosler MT900R",
+        "brand": "Mosler",
+        "class": "GT",
+        "scale": "1:32",
+        "motor": "Flat-6 21K"
+      }
+    },
+    {
+      "rank": 2,
+      "group": 1,
+      "kind": "driver",
+      "name": "Bjorn",
+      "nickname": "Bjorn",
+      "team_members": [],
+      "uid": "51380719-97c2-4371-aec4-b5ea38e865f6",
+      "stats": {
+        "laps": 68,
+        "time_ms": 466554,
+        "best_ms": 6616,
+        "avg_ms": 6861,
+        "median_ms": 6701,
+        "consistency": 99.6,
+        "best5_ms": 6644,
+        "best3_in_row_ms": 6677,
+        "gap_leader": 1,
+        "laps_down": 1,
+        "laps_led": 10,
+        "lane_laps": [
+          34,
+          34
+        ],
+        "lane_best_ms": [
+          6642,
+          6616
+        ],
+        "points": 68,
+        "false_starts": 0,
+        "reaction_ms": 201
+      },
+      "car": {
+        "uid": "92d3a94d-564f-4e8f-870c-dd8c750c4206",
+        "name": "Corvette C8R",
+        "brand": "Chevrolet",
+        "class": "GT",
+        "scale": "1:32",
+        "motor": "Flat-6 21K"
+      }
+    },
+    {
+      "rank": 3,
+      "group": 1,
+      "kind": "driver",
+      "name": "Joanne",
+      "nickname": "Joanne",
+      "team_members": [],
+      "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0",
+      "stats": {
+        "laps": 67,
+        "time_ms": 464827,
+        "best_ms": 6804,
+        "avg_ms": 6938,
+        "median_ms": 6870,
+        "consistency": 99.6,
+        "best5_ms": 6809,
+        "best3_in_row_ms": 6817,
+        "gap_leader": 2,
+        "laps_down": 2,
+        "laps_led": 3,
+        "lane_laps": [
+          33,
+          34
+        ],
+        "lane_best_ms": [
+          6804,
+          6821
+        ],
+        "points": 67,
+        "false_starts": 0,
+        "reaction_ms": 210
+      },
+      "car": {
+        "uid": "f9963ceb-de06-48bc-b2de-394c36669174",
+        "name": "Hyundai N-Vision",
+        "brand": "Hyundai",
+        "class": "Concept",
+        "scale": "1:32",
+        "motor": "Flat-6 21K"
+      }
+    },
+    {
+      "rank": 4,
+      "group": 1,
+      "kind": "driver",
+      "name": "Snor",
+      "nickname": "Snor",
+      "team_members": [],
+      "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee",
+      "stats": {
+        "laps": 65,
+        "time_ms": 467476,
+        "best_ms": 6919,
+        "avg_ms": 7195,
+        "median_ms": 7015,
+        "consistency": 99.4,
+        "best5_ms": 6931,
+        "best3_in_row_ms": 6937,
+        "gap_leader": 4,
+        "laps_down": 4,
+        "laps_led": 0,
+        "lane_laps": [
+          33,
+          32
+        ],
+        "lane_best_ms": [
+          6919,
+          6971
+        ],
+        "points": 65,
+        "false_starts": 0,
+        "reaction_ms": 220
+      },
+      "car": {
+        "uid": "0d15b9f7-e84d-4f7b-b738-fd7cea5f9486",
+        "name": "Shelby Cobra",
+        "brand": "Shelby",
+        "class": "Classic",
+        "scale": "1:32",
+        "motor": "Flat-6 21K"
+      }
+    },
+    {
+      "rank": 5,
+      "group": 1,
+      "kind": "driver",
+      "name": "Hennie",
+      "nickname": "Hennie",
+      "team_members": [],
+      "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7",
+      "stats": {
+        "laps": 63,
+        "time_ms": 466993,
+        "best_ms": 7174,
+        "avg_ms": 7413,
+        "median_ms": 7292,
+        "consistency": 99.2,
+        "best5_ms": 7200,
+        "best3_in_row_ms": 7209,
+        "gap_leader": 6,
+        "laps_down": 6,
+        "laps_led": 0,
+        "lane_laps": [
+          32,
+          31
+        ],
+        "lane_best_ms": [
+          7174,
+          7204
+        ],
+        "points": 63,
+        "false_starts": 0,
+        "reaction_ms": 238
+      },
+      "car": {
+        "uid": "8b46e377-3487-49f5-9e92-c9a972f720f7",
+        "name": "Land Rover Defender",
+        "brand": "Land Rover",
+        "class": "Off-road",
+        "scale": "1:32",
+        "motor": "Flat-6 21K"
+      }
+    }
+  ],
+  "uid": "c4fd5e47-4a4d-4f58-8df6-38ec95ddc299",
+  "installation_id": "0b6e2e77-dd8b-43cc-9b48-69412cd591fe",
+  "race_uid": "80955e02-7c10-43b6-b9d6-5e9912ad32d0",
+  "track_uid": "27651643-2081-400f-8fdc-7d1176a6eb23",
+  "stats_version": 2,
+  "format": {
+    "finish": "timed",
+    "finish_value": 120,
+    "ranking": "LAP_COUNT",
+    "rotation": "RoundRobin",
+    "heats": 10,
+    "team": false,
+    "fuel": false,
+    "step_up": false,
+    "practice": false
+  },
+  "track": {
+    "uid": "27651643-2081-400f-8fdc-7d1176a6eb23",
+    "name": "SlotForge GP",
+    "scale": 32,
+    "lane_lengths_ft": [
+      52.5,
+      54.1
+    ]
+  },
+  "duration_ms": 1650000,
+  "yellow_flags": 1,
+  "restarts": 0,
+  "heats": [
+    {
+      "heat": 1,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b",
+          "laps_ms": [
+            10359,
+            6447,
+            6434,
+            6485,
+            6467,
+            6452,
+            6480,
+            6480,
+            6447,
+            6477,
+            6468,
+            6435,
+            6473,
+            6472,
+            6470,
+            6467,
+            6439
+          ],
+          "reaction_ms": 220,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "51380719-97c2-4371-aec4-b5ea38e865f6",
+          "laps_ms": [
+            7271,
+            6686,
+            6669,
+            6702,
+            6678,
+            6680,
+            6674,
+            6690,
+            6712,
+            6696,
+            6651,
+            6689,
+            6709,
+            10972,
+            6691,
+            6660,
+            6706
+          ],
+          "reaction_ms": 216,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 2,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0",
+          "laps_ms": [
+            7470,
+            6811,
+            6848,
+            6825,
+            6821,
+            6804,
+            6826,
+            9477,
+            6855,
+            6825,
+            6879,
+            6857,
+            6840,
+            6873,
+            6814,
+            6852
+          ],
+          "reaction_ms": 295,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee",
+          "laps_ms": [
+            7682,
+            10779,
+            7046,
+            7010,
+            7065,
+            7009,
+            7023,
+            6971,
+            7085,
+            7051,
+            7092,
+            7017,
+            7002,
+            7058,
+            7112,
+            7045
+          ],
+          "reaction_ms": 220,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 3,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7",
+          "laps_ms": [
+            7906,
+            7277,
+            7275,
+            7205,
+            7420,
+            7315,
+            7215,
+            7237,
+            7174,
+            7312,
+            7292,
+            7223,
+            7310,
+            7240,
+            7212,
+            7306
+          ],
+          "reaction_ms": 301,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b",
+          "laps_ms": [
+            7229,
+            6692,
+            6660,
+            6655,
+            6636,
+            6699,
+            6694,
+            6661,
+            6712,
+            6690,
+            6699,
+            6645,
+            6671,
+            6659,
+            6667,
+            6639,
+            6711
+          ],
+          "reaction_ms": 210,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 4,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "51380719-97c2-4371-aec4-b5ea38e865f6",
+          "laps_ms": [
+            7258,
+            6691,
+            6731,
+            6684,
+            6709,
+            6763,
+            6700,
+            6702,
+            6685,
+            6688,
+            6701,
+            6642,
+            6701,
+            6755,
+            6712,
+            6685,
+            11183
+          ],
+          "reaction_ms": 212,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0",
+          "laps_ms": [
+            7474,
+            6883,
+            6874,
+            6870,
+            6854,
+            6903,
+            6906,
+            6859,
+            6883,
+            6904,
+            6843,
+            6912,
+            6869,
+            6887,
+            6877,
+            6862,
+            6898
+          ],
+          "reaction_ms": 241,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 5,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee",
+          "laps_ms": [
+            7598,
+            6997,
+            7077,
+            7012,
+            7086,
+            6970,
+            6944,
+            6987,
+            7046,
+            7008,
+            9519,
+            9579,
+            7007,
+            6973,
+            6983,
+            7007
+          ],
+          "reaction_ms": 297,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7",
+          "laps_ms": [
+            8100,
+            7290,
+            7275,
+            9291,
+            7314,
+            7304,
+            7213,
+            7312,
+            7206,
+            7369,
+            7227,
+            7350,
+            7243,
+            7264,
+            7294,
+            7333
+          ],
+          "reaction_ms": 290,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 6,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "51380719-97c2-4371-aec4-b5ea38e865f6",
+          "laps_ms": [
+            7351,
+            6696,
+            6753,
+            6740,
+            6716,
+            6720,
+            6685,
+            6744,
+            6705,
+            6662,
+            6774,
+            6681,
+            6696,
+            6712,
+            6680,
+            6706,
+            6709
+          ],
+          "reaction_ms": 279,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b",
+          "laps_ms": [
+            7219,
+            6691,
+            6675,
+            6696,
+            6660,
+            6651,
+            6711,
+            6676,
+            6706,
+            6701,
+            6652,
+            6642,
+            6651,
+            6677,
+            6648,
+            6701,
+            6665
+          ],
+          "reaction_ms": 215,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 7,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee",
+          "laps_ms": [
+            7616,
+            6975,
+            6935,
+            6937,
+            7073,
+            6999,
+            7006,
+            6991,
+            6919,
+            6970,
+            6938,
+            6928,
+            6944,
+            6961,
+            7002,
+            6982,
+            6997
+          ],
+          "reaction_ms": 332,
+          "false_starts": 0,
+          "drift": [
+            5
+          ],
+          "no_record": [
+            5
+          ]
+        },
+        {
+          "lane": 1,
+          "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0",
+          "laps_ms": [
+            7390,
+            6922,
+            6821,
+            6876,
+            6883,
+            6826,
+            6909,
+            6883,
+            6872,
+            6906,
+            6912,
+            6844,
+            6861,
+            6881,
+            6930,
+            6945,
+            6908
+          ],
+          "reaction_ms": 210,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 8,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b",
+          "laps_ms": [
+            7003,
+            6441,
+            6470,
+            6483,
+            6446,
+            6481,
+            6447,
+            6471,
+            6446,
+            6467,
+            6452,
+            6445,
+            6432,
+            6467,
+            6449,
+            6506,
+            6445,
+            6455
+          ],
+          "reaction_ms": 212,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7",
+          "laps_ms": [
+            7956,
+            7259,
+            10698,
+            7213,
+            7204,
+            7243,
+            7407,
+            7442,
+            7315,
+            7386,
+            7317,
+            7370,
+            7224,
+            7348,
+            7267
+          ],
+          "reaction_ms": 341,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 9,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0",
+          "laps_ms": [
+            7471,
+            6822,
+            6879,
+            6822,
+            6848,
+            6805,
+            6891,
+            6846,
+            6896,
+            6825,
+            6811,
+            6836,
+            6864,
+            6907,
+            6813,
+            6855,
+            6832
+          ],
+          "reaction_ms": 252,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "51380719-97c2-4371-aec4-b5ea38e865f6",
+          "laps_ms": [
+            7253,
+            6650,
+            6700,
+            6681,
+            6702,
+            6671,
+            6674,
+            6707,
+            6716,
+            6667,
+            6706,
+            6726,
+            6616,
+            6720,
+            6716,
+            6698,
+            6695
+          ],
+          "reaction_ms": 201,
+          "false_starts": 0
+        }
+      ]
+    },
+    {
+      "heat": 10,
+      "group": 1,
+      "lanes": [
+        {
+          "lane": 0,
+          "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7",
+          "laps_ms": [
+            7816,
+            7413,
+            7270,
+            7333,
+            7328,
+            7227,
+            7280,
+            7297,
+            7242,
+            7233,
+            7298,
+            7290,
+            7243,
+            7226,
+            7292,
+            7252
+          ],
+          "reaction_ms": 238,
+          "false_starts": 0
+        },
+        {
+          "lane": 1,
+          "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee",
+          "laps_ms": [
+            7718,
+            7046,
+            7030,
+            7026,
+            7023,
+            6992,
+            7002,
+            7115,
+            7156,
+            7035,
+            6973,
+            7058,
+            7008,
+            7117,
+            7057,
+            7107
+          ],
+          "reaction_ms": 315,
+          "false_starts": 0
+        }
+      ]
+    }
+  ]
+}
