@@ -1,0 +1,69 @@
+{
+  "club_id": "james-slotshed-b953",
+  "updated_at": 1796797919407,
+  "settings": {
+    "k_factor": 32,
+    "start_rating": 1500,
+    "provisional_races": 5,
+    "provisional_multiplier": 2,
+    "reset_at": 0
+  },
+  "race_count": 10,
+  "rankings": [
+    {
+      "position": 1,
+      "key": "driver:james|james",
+      "name": "James",
+      "nickname": "James",
+      "rating": 1638,
+      "races": 10,
+      "wins": 6,
+      "last_change": 9.5,
+      "last_raced": 1796410800000
+    },
+    {
+      "position": 2,
+      "key": "driver:bjorn|bjorn",
+      "name": "Bjorn",
+      "nickname": "Bjorn",
+      "rating": 1618.1,
+      "races": 10,
+      "wins": 4,
+      "last_change": 2.1,
+      "last_raced": 1796410800000
+    },
+    {
+      "position": 3,
+      "key": "driver:joanne|joanne",
+      "name": "Joanne",
+      "nickname": "Joanne",
+      "rating": 1492.5,
+      "races": 10,
+      "wins": 0,
+      "last_change": 0.4,
+      "last_raced": 1796410800000
+    },
+    {
+      "position": 4,
+      "key": "driver:snor|snor",
+      "name": "Snor",
+      "nickname": "Snor",
+      "rating": 1422.7,
+      "races": 10,
+      "wins": 0,
+      "last_change": -4.2,
+      "last_raced": 1796410800000
+    },
+    {
+      "position": 5,
+      "key": "driver:hennie|hennie",
+      "name": "Hennie",
+      "nickname": "Hennie",
+      "rating": 1328.6,
+      "races": 10,
+      "wins": 0,
+      "last_change": -7.9,
+      "last_raced": 1796410800000
+    }
+  ]
+}
