@@ -1,0 +1,32 @@
+{
+  "uid:53efdd4d-2702-4b7e-a80e-9c8c11ce726b": {
+    "name": "James",
+    "nickname": "James",
+    "home_track": "SlotForge GP",
+    "uid": "53efdd4d-2702-4b7e-a80e-9c8c11ce726b"
+  },
+  "uid:51380719-97c2-4371-aec4-b5ea38e865f6": {
+    "name": "Bjorn",
+    "nickname": "Bjorn",
+    "home_track": "SlotForge GP",
+    "uid": "51380719-97c2-4371-aec4-b5ea38e865f6"
+  },
+  "uid:0a9a4811-5590-4923-9e1d-0ef6418c77c0": {
+    "name": "Joanne",
+    "nickname": "Joanne",
+    "home_track": "SlotForge GP",
+    "uid": "0a9a4811-5590-4923-9e1d-0ef6418c77c0"
+  },
+  "uid:c93eb23c-2d18-44c1-8119-b7402474b4ee": {
+    "name": "Snor",
+    "nickname": "Snor",
+    "home_track": "SlotForge GP",
+    "uid": "c93eb23c-2d18-44c1-8119-b7402474b4ee"
+  },
+  "uid:97ef31d2-6fd1-4afc-bb9a-680011b13cb7": {
+    "name": "Hennie",
+    "nickname": "Hennie",
+    "home_track": "SlotForge GP",
+    "uid": "97ef31d2-6fd1-4afc-bb9a-680011b13cb7"
+  }
+}
